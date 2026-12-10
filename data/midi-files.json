@@ -400,6 +400,15 @@
   },
   {
     "group": "Other sources",
+    "title": "Lost MIDI Archive",
+    "url": "https://lostmidi.dzhes.app/",
+    "description": "A Chinese-language archive documenting early-web MIDI, including credits, historical sources, and recovery notes.",
+    "license": "Varies by record",
+    "licenseNote": "The archive's About page directs readers to individual records for copyright, distribution permission, and download availability. Check the record's rights information before reusing a file.",
+    "commercialUse": "unclear"
+  },
+  {
+    "group": "Other sources",
     "title": "FreeMidi.org",
     "url": "https://freemidi.org/",
     "description": "A user-contributed collection of MIDI files sorted by genre and artist, mostly popular songs.",
